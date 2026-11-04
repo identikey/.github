@@ -14,3 +14,7 @@ The community support has been key in being able to develop a modern, usable lib
 ## IdentiKey Identity Manager Mobile App
 
 Currently in Testflight
+
+---
+
+https://github.com/WorldTreeNetwork
